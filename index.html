@@ -770,9 +770,9 @@
         </div>
 
         <button id="send-sms-btn" type="button">
-          💬 Send SMS Request
+          ✅ Click to Submit
         </button>
-        <p class="modal-disclaimer">Opens your SMS app pre-filled — no data stored.</p>
+        <p class="modal-disclaimer">Opens WhatsApp pre-filled — no data stored.</p>
       </div>
     </div>
 
@@ -1301,7 +1301,7 @@
           msg ? `Note: ${msg}` : ""
         ].filter(Boolean).join("\n");
 
-        window.location.href = `sms:4158770687?body=${encodeURIComponent(body)}`;
+        window.open(`https://wa.me/14158770687?text=${encodeURIComponent(body)}`, "_blank");
       });
     }
 
